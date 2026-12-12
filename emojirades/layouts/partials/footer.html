@@ -1,0 +1,17 @@
+<!-- Footer -->
+<footer class="wrapper style1 align-center">
+    <div class="inner">
+        <ul class="icons">
+            {{ with site.Params.social.github }}<li><a target="_blank" rel="noopener" href="{{ . }}" class="icon brands style2 fa-github"><span class="label">GitHub</span></a></li>{{ end }}
+            {{ with site.Params.social.twitter }}<li><a target="_blank" rel="noopener" href="{{ . }}" class="icon brands style2 fa-twitter"><span class="label">Twitter</span></a></li>{{ end }}
+            {{ with site.Params.social.instagram }}<li><a target="_blank" rel="noopener" href="{{ . }}" class="icon brands style2 fa-instagram"><span class="label">Instagram</span></a></li>{{ end }}
+            {{ with site.Params.social.linkedin }}<li><a target="_blank" rel="noopener" href="{{ . }}" class="icon brands style2 fa-linkedin"><span class="label">LinkedIn</span></a></li>{{ end }}
+            {{ with site.Params.social.email }}<li><a href="mailto:{{ . }}" class="fav icon style2 fa-envelope"><span class="label">Email</span></a></li>{{ end }}
+        </ul>
+        <p>
+            &copy; {{ now.Year }} <a target="_blank" rel="noopener" href="https://github.com/emojirades/">Emojirades Developers</a><span class="footerspacer icon solid fa-diamond"></span>
+            Website theme 'Hugo Story' by <a target="_blank" rel="noopener" href="https://github.com/caressofsteel/hugo-story">CaressOfSteel</a><span class="footerspacer icon solid fa-diamond"></span>
+            Images courtesy of <a target="_blank" rel="noopener" href="https://unsplash.com">Unsplash</a>
+        </p>
+    </div>
+</footer>

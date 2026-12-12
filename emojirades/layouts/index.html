@@ -1,6 +1,6 @@
 {{ define "main" }}
-	{{ partial "banner" site.Data.intro }}
-	{{ partial "customspotlight" site.Data.rules }}
-	{{ partial "customspotlight" site.Data.install }}
-	{{ partial "template/footer" . }}
+	{{ partial "banner" hugo.Data.intro }}
+	{{ partial "customspotlight" hugo.Data.rules }}
+	{{ partial "customspotlight" hugo.Data.install }}
+	{{ partial "footer" . }}
 {{ end }}

@@ -1,0 +1,37 @@
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s | %s" .Title site.Title }}{{ end }}</title>
+    <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+    {{ with site.Params.author }}<meta name="author" content="{{ . }}">{{ end }}
+    <link rel="canonical" href="{{ .Permalink }}">
+    {{ with .OutputFormats.Get "rss" }}
+        <link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ site.Title }}">
+    {{ end }}
+    {{ if site.Params.favicon }}{{ partial "favicon" . }}{{ end }}
+
+    {{ $sassOpts := dict
+        "transpiler" "dartsass"
+        "targetPath" "css/main.css"
+        "outputStyle" (cond hugo.IsDevelopment "expanded" "compressed")
+        "enableSourceMap" hugo.IsDevelopment
+        "silenceDeprecations" (slice "import" "global-builtin" "slash-div")
+        "silenceDependencyDeprecations" true
+    }}
+    {{ with resources.Get "sass/main.scss" | css.Sass $sassOpts }}
+        <link rel="stylesheet" href="{{ .RelPermalink }}">
+    {{ end }}
+
+    {{ $noscriptOpts := merge $sassOpts (dict "targetPath" "css/noscript.css") }}
+    {{ with resources.Get "sass/noscript.scss" | css.Sass $noscriptOpts }}
+        <noscript><link rel="stylesheet" href="{{ .RelPermalink }}"></noscript>
+    {{ end }}
+
+    {{ range site.Params.asset.fontawesome_css }}
+        <link rel="stylesheet" href="{{ . | absURL }}">
+    {{ end }}
+
+    {{ template "_internal/opengraph.html" . }}
+    {{ template "_internal/twitter_cards.html" . }}
+    <meta name="generator" content="Hugo {{ hugo.Version }}">
+</head>

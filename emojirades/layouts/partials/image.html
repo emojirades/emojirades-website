@@ -1,0 +1,25 @@
+{{- $src := .src -}}
+{{- $alt := .alt | default "" -}}
+{{- $sizes := .sizes | default "100vw" -}}
+{{- $loading := .loading | default "lazy" -}}
+{{- $fetchpriority := .fetchpriority | default "" -}}
+{{- $class := .class | default "" -}}
+
+{{- with resources.Get $src -}}
+  {{- $img := . -}}
+  {{- $srcset := slice -}}
+  {{- range (slice 320 480 640 960 1280 1600) -}}
+    {{- if le . $img.Width -}}
+      {{- $variant := $img.Resize (printf "%dx webp q82" .) -}}
+      {{- $srcset = $srcset | append (printf "%s %dw" $variant.RelPermalink $variant.Width) -}}
+    {{- end -}}
+  {{- end -}}
+  <picture>
+    {{- with $srcset }}
+      <source type="image/webp" srcset="{{ delimit . ", " }}" sizes="{{ $sizes }}">
+    {{- end }}
+    <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $alt }}" loading="{{ $loading }}" decoding="async"{{ with $fetchpriority }} fetchpriority="{{ . }}"{{ end }}{{ with $class }} class="{{ . }}"{{ end }}>
+  </picture>
+{{- else -}}
+  <img src="{{ $src | relURL }}" alt="{{ $alt }}" loading="{{ $loading }}" decoding="async"{{ with $fetchpriority }} fetchpriority="{{ . }}"{{ end }}{{ with $class }} class="{{ . }}"{{ end }}>
+{{- end -}}

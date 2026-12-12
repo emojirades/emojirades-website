@@ -2,12 +2,12 @@
 <section class="spotlight {{ .style }}"{{ with .id }} id="{{ . }}"{{ end }}>
     <div class="content">
         {{ with .title }}<h2>{{ . }}</h2>{{ end }}
-        {{ with .content }}<p>{{ . | safeHTML }}</p>{{ end }}
+        {{ with .content }}{{ . | safeHTML }}{{ end }}
         {{ with .button }}<ul class="actions stacked">
             <li><a href="{{ .link }}" class="button primary large wide smooth-scroll-middle">{{ .label }}</a></li>
         </ul>{{ end }}
     </div>
     {{ with .image }}<div class="image">
-        <img src="{{.}}" />
-    </div>{{end}}
+        {{ partial "image" (dict "src" . "alt" ($.image_alt | default "") "sizes" "(max-width: 736px) 100vw, 50vw") }}
+    </div>{{ end }}
 </section>

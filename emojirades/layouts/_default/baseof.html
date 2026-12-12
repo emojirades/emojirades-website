@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale | default "en" }}">
+    {{ partial "head" . }}
+
+    <body class="is-preload">
+        <div id="wrapper" class="divided">
+            {{- block "main" . }}{{- end }}
+        </div>
+
+        {{ partial "scripts" . }}
+    </body>
+</html>

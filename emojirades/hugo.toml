@@ -1,0 +1,37 @@
+# -----------------------------------------------
+# Basic Configuration
+# -----------------------------------------------
+
+baseURL = "https://emojirades.io/"
+title = "Emojirades"
+locale = "en"
+theme = "hugo-story"
+
+# -----------------------------------------------
+# Hugo Built-in Features
+# -----------------------------------------------
+
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "section"]
+
+# -----------------------------------------------
+# Site Parameters
+# -----------------------------------------------
+
+[params]
+  description = "A game for timewasters"
+  author = "Emojirades Developers"
+  favicon = true
+  images = ["images/intro.jpg"]
+
+[params.social]
+  github = "https://github.com/emojirades/"
+  email = "support@emojirades.io"
+
+# -----------------------------------------------
+# Version Requirements
+# -----------------------------------------------
+
+[module]
+  [module.hugoVersion]
+    min = "0.170.0"
