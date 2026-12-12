@@ -2,7 +2,7 @@
 title: "You're all set"
 description: "Successfully onboarded Emojirades to your Slack workspace. Here are the next steps to get started."
 layout: "success"
-url: "/success/"
+url: "/success.html"
 sitemap:
   disable: true
 ---
