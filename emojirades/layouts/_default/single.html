@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section class="wrapper style1 content-page">
+    <div class="inner">
+        <article class="content-card">
+            <p class="section-eyebrow">How it works</p>
+            <h1>{{ .Title }}</h1>
+            <div class="content-body">
+                {{ .Content }}
+            </div>
+            <ul class="actions">
+                <li><a href="{{ site.Home.RelPermalink }}#install" class="button primary large">Add to Slack</a></li>
+                <li><a href="{{ site.Home.RelPermalink }}" class="button large">Back to home</a></li>
+            </ul>
+        </article>
+    </div>
+</section>
+{{ partial "footer" . }}
+{{ end }}

@@ -15,3 +15,5 @@ sitemap:
    In the channel, type `@emojirades new game @player1 @player2`.
 3. **Need a hand?**
    Ask the bot for its command list with `@emojirades help`.
+
+New to Emojirades? [Read how the game works]({{< ref "how-it-works.md" >}}).

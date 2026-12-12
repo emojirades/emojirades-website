@@ -8,6 +8,7 @@ content: |
   <p>In the main channel, the second player must attempt to convey that phrase using only emoji and punctuation which can be typed on a standard keyboard. (No alphanumeric characters, extended UTF, or ascii art.)</p>
   <p>Other players may then attempt to guess. When a player has correctly guessed, the bot will detect and award the win by giving the player a point.</p>
   <p>The second player will then think up a new phrase and send it to the winner, who will then repeat the process.</p>
+  <p><a href="/how-it-works.html">Read the full guide</a></p>
 button: 
   label: "Install"
   link: "#install"

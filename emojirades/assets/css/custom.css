@@ -606,3 +606,102 @@ a:hover {
         border-radius: 1.25rem;
     }
 }
+
+/* Content pages */
+.content-page {
+    padding-top: 8rem;
+    padding-bottom: 5rem;
+}
+
+.wrapper.style1.content-page > .inner {
+    width: min(52rem, 100% - 3rem);
+    max-width: none;
+}
+
+.content-card {
+    padding: clamp(2rem, 5vw, 4rem);
+    border: 1px solid var(--border);
+    border-radius: 1.5rem;
+    background: var(--surface);
+    box-shadow: 0 24px 70px rgba(28, 24, 33, 0.09);
+}
+
+.content-card .section-eyebrow {
+    margin-bottom: 0.9rem;
+}
+
+.content-card h1 {
+    margin: 0 0 1.5rem;
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    line-height: 1.05;
+}
+
+.content-body h2 {
+    margin: 2.5rem 0 1rem;
+    font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+}
+
+.content-body h2:first-child {
+    margin-top: 0;
+}
+
+.content-body p,
+.content-body li {
+    color: var(--text-muted);
+}
+
+.content-body p {
+    margin: 0 0 1rem;
+}
+
+.content-body ul,
+.content-body ol {
+    margin: 0 0 1.25rem;
+    padding-left: 1.35rem;
+}
+
+.content-body li {
+    margin-bottom: 0.5rem;
+}
+
+.content-body li:last-child {
+    margin-bottom: 0;
+}
+
+.content-body li::marker {
+    color: var(--brand);
+    font-weight: 600;
+}
+
+.content-body code {
+    padding: 0.15rem 0.45rem;
+    border: 1px solid rgba(74, 21, 75, 0.12);
+    border-radius: 0.35rem;
+    background: rgba(74, 21, 75, 0.06);
+    color: var(--brand);
+    font-size: 0.9em;
+}
+
+.content-body p > code:only-child {
+    display: inline-block;
+    margin: 0.25rem 0 0.75rem;
+    padding: 0.55rem 0.75rem;
+}
+
+.content-card .actions {
+    margin-top: 2.5rem;
+}
+
+@media (max-width: 736px) {
+    .content-page {
+        padding-top: 6rem;
+    }
+
+    .wrapper.style1.content-page > .inner {
+        width: min(100% - 2rem, 52rem);
+    }
+
+    .content-card {
+        border-radius: 1.25rem;
+    }
+}
