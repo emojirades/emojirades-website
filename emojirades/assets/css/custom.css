@@ -474,3 +474,135 @@ a:hover {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* Onboarding success */
+.success-page {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 6rem;
+    padding-bottom: 4rem;
+}
+
+.wrapper.style1.success-page > .inner {
+    width: min(52rem, 100% - 3rem);
+    max-width: none;
+}
+
+.success-card {
+    padding: clamp(2rem, 5vw, 4rem);
+    border: 1px solid var(--border);
+    border-radius: 1.5rem;
+    background: var(--surface);
+    box-shadow: 0 24px 70px rgba(28, 24, 33, 0.09);
+    text-align: left;
+}
+
+.success-check {
+    display: grid;
+    place-items: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 50%;
+    background: rgba(74, 21, 75, 0.08);
+    color: var(--brand);
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.success-card .hero-eyebrow {
+    margin-bottom: 0.9rem;
+}
+
+.success-card h1 {
+    margin: 0 0 0.75rem;
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    line-height: 1.05;
+}
+
+.success-lead {
+    margin: 0 0 2rem;
+    color: var(--text-muted);
+    font-size: 1.08rem;
+}
+
+.success-body h2 {
+    margin: 0 0 1.25rem;
+    font-size: 1.15rem;
+}
+
+.success-body ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+}
+
+.success-body ol li {
+    position: relative;
+    padding: 0 0 1.25rem 3rem;
+    counter-increment: step;
+}
+
+.success-body ol li:last-child {
+    padding-bottom: 0;
+}
+
+.success-body ol li::before {
+    content: counter(step);
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background: rgba(242, 199, 68, 0.25);
+    color: var(--brand);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.success-body ol li strong {
+    display: block;
+    color: var(--text);
+    font-weight: 600;
+}
+
+.success-body code {
+    display: inline-block;
+    margin: 0.2rem 0;
+    padding: 0.2rem 0.5rem;
+    border: 1px solid rgba(74, 21, 75, 0.12);
+    border-radius: 0.4rem;
+    background: rgba(74, 21, 75, 0.06);
+    color: var(--brand);
+    font-size: 0.85em;
+    white-space: normal;
+}
+
+.success-card .actions {
+    margin: 2rem 0 0;
+}
+
+.success-footer {
+    margin: 1.75rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.88rem;
+}
+
+@media (max-width: 736px) {
+    .success-page {
+        padding-top: 6rem;
+    }
+
+    .wrapper.style1.success-page > .inner {
+        width: min(100% - 2rem, 52rem);
+    }
+
+    .success-card {
+        border-radius: 1.25rem;
+    }
+}

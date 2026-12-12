@@ -1,0 +1,38 @@
+{{ define "main" }}
+<section class="wrapper style1 align-center success-page">
+    <div class="inner">
+        <div class="success-card">
+            <div class="success-check" aria-hidden="true">&#10003;</div>
+            <p class="hero-eyebrow">Emojirades</p>
+            <h1>You're all set!</h1>
+            <p class="success-lead" id="success-message">Successfully onboarded to Emojirades.</p>
+
+            <div class="success-body">
+                {{ .Content }}
+            </div>
+
+            <ul class="actions special">
+                <li><a href="{{ site.Home.RelPermalink }}#install" class="button primary large">Visit emojirades.io</a></li>
+                <li><a href="https://app.slack.com/client" class="button large" target="_blank" rel="noopener">Open Slack</a></li>
+            </ul>
+
+            <p class="success-footer">
+                Trouble getting started?
+                <a href="mailto:{{ site.Params.social.email }}">Contact support</a>.
+            </p>
+        </div>
+    </div>
+</section>
+{{ partial "footer" . }}
+<script>
+    (function () {
+        var message = document.getElementById("success-message");
+        var team = new URLSearchParams(window.location.search).get("team");
+
+        if (message && team) {
+            message.textContent =
+                "Successfully onboarded " + team + " to Emojirades.";
+        }
+    })();
+</script>
+{{ end }}
