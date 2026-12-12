@@ -4,10 +4,10 @@ style: "style1 orient-right content-align-left image-position-center onscroll-im
 id: "rules"
 title: "How the game works"
 content: |
-  <p>The first player chooses a short, well known phrase (like a movie title, or a famous person's name), and sends that as a direct message to the second player.</p>
-  <p>In the main channel, the second player must attempt to convey that phrase using only emoji and punctuation which can be typed on a standard keyboard. (No alphanumeric characters, extended UTF, or ascii art.)</p>
+  <p>An admin or the old winner starts a game by naming an old winner and a new winner. The old winner sends a short, well known phrase (like a movie title, or a famous person's name) to the Emojirades bot in a direct message — players never DM each other.</p>
+  <p>The bot passes the phrase to the winner. In the main channel, the winner must attempt to convey that phrase using only emoji and punctuation which can be typed on a standard keyboard. (No alphanumeric characters, extended UTF, or ascii art.)</p>
   <p>Other players may then attempt to guess. When a player has correctly guessed, the bot will detect and award the win by giving the player a point.</p>
-  <p>The second player will then think up a new phrase and send it to the winner, who will then repeat the process.</p>
+  <p>The clue giver then sends a new phrase to the bot for the player who guessed correctly, and that player becomes the next clue giver.</p>
   <p><a href="/how-it-works.html">Read the full guide</a></p>
 button: 
   label: "Install"

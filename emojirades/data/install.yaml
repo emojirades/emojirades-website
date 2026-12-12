@@ -18,6 +18,9 @@ content: |
       @emojirades new game @player1 @player2
     </code>
     <br>
+    The first player will get a DM from the bot asking for the phrase. They reply with
+    <code>emojirade &lt;phrase&gt;</code>, and the bot passes it to the second player.
+    <br>
     <br>
     You can at any time ask the bot for a list of commands:
     <br>
