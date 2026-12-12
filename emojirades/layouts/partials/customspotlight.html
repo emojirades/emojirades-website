@@ -1,6 +1,7 @@
 <!-- CustomSpotlight -->
 <section class="spotlight {{ .style }}"{{ with .id }} id="{{ . }}"{{ end }}>
     <div class="content">
+        {{ with .eyebrow }}<p class="section-eyebrow">{{ . }}</p>{{ end }}
         {{ with .title }}<h2>{{ . }}</h2>{{ end }}
         {{ with .content }}{{ . | safeHTML }}{{ end }}
         {{ with .button }}<ul class="actions stacked">

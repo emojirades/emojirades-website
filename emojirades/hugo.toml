@@ -19,7 +19,7 @@ disableKinds = ["taxonomy", "term", "section"]
 # -----------------------------------------------
 
 [params]
-  description = "A game for timewasters"
+  description = "Emojirades is an emoji charades game for Slack. One player describes a phrase with emojis, and everyone else guesses."
   author = "Emojirades Developers"
   favicon = true
   images = ["images/intro.jpg"]

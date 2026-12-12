@@ -5,6 +5,7 @@
     <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
     {{ with site.Params.author }}<meta name="author" content="{{ . }}">{{ end }}
     <link rel="canonical" href="{{ .Permalink }}">
+    <link rel="preload" href="{{ "fonts/instrument-sans-latin-wght.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
     {{ with .OutputFormats.Get "rss" }}
         <link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ site.Title }}">
     {{ end }}
@@ -30,6 +31,9 @@
     {{ range site.Params.asset.fontawesome_css }}
         <link rel="stylesheet" href="{{ . | absURL }}">
     {{ end }}
+
+    {{ $custom := resources.Get "css/custom.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $custom.RelPermalink }}">
 
     {{ template "_internal/opengraph.html" . }}
     {{ template "_internal/twitter_cards.html" . }}

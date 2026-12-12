@@ -3,9 +3,14 @@
     {{ partial "head" . }}
 
     <body class="is-preload">
-        <div id="wrapper" class="divided">
-            {{- block "main" . }}{{- end }}
-        </div>
+        <a class="skip-link" href="#main">Skip to content</a>
+        {{ partial "header" . }}
+
+        <main id="main">
+            <div id="wrapper" class="divided">
+                {{- block "main" . }}{{- end }}
+            </div>
+        </main>
 
         {{ partial "scripts" . }}
     </body>

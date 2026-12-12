@@ -1,4 +1,5 @@
 ####################### CustomSpotlight #########################
+eyebrow: "Get started"
 style: "style1 orient-left content-align-left image-position-center onscroll-image-fade-in"
 id: "install"
 title: "Install to Slack"

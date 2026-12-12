@@ -1,11 +1,15 @@
 ####################### Intro #########################
+eyebrow: "Emoji charades for Slack"
 style: "style1 orient-left content-align-left image-position-right fullscreen onload-image-fade-in onload-content-fade-right"
 title: "Emojirades"
 subtitle: |
   Like charades, but with emojis
 content: |
-  One person writes a set of emojis and everyone else attempts to guess what they mean!
+  One person writes a set of emojis. Everyone else guesses what they mean — the bot keeps score.
 button:
-  label: "Game Rules"
+  label: "Add to Slack"
+  link: "https://onboarding.emojirades.io/initiate"
+secondary_button:
+  label: "How it works"
   link: "#rules"
 image: "images/intro.jpg"
